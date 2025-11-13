@@ -15,10 +15,8 @@ public:
 	PmergeMe& operator=(const PmergeMe& other);
 	~PmergeMe();
 
-	// Parse & validation des arguments -> std::vector<int> de base
 	std::vector<int> parseArgs(int argc, char **argv);
 
-	// Tri Ford-Johnson générique (vector, deque)
 	template<typename T>
 	void fordJohnsonSort(T& container);
 

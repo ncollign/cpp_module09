@@ -40,8 +40,6 @@ std::vector<int> PmergeMe::parseArgs(int argc, char **argv) {
 		if (num < 0 || num > INT_MAX)
 			throw std::runtime_error("Error");
 
-		// (Optionnel) check doublons plus tard au moment du tri
-
 		out.push_back(static_cast<int>(num));
 	}
 	return out;
